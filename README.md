@@ -90,12 +90,12 @@ Les points de vue s'ouvrent aussi par l'adresse : `#facade`, `#detail`, `#troisq
 
 Téléchargez la dernière version sur la page [Releases](https://github.com/JulesROGUE/temple-du-ciel-3d/releases/latest).
 
-**Windows** : téléchargez l'exécutable portable `…-portable.exe` et lancez-le directement, sans installation. L'exécutable n'est pas signé : si SmartScreen affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires** puis **Exécuter quand même**.
+**Windows** : téléchargez l'exécutable portable `Temple.du.Ciel.3D-<version>-portable.exe` et lancez-le directement, sans installation. L'exécutable n'est pas signé : si SmartScreen affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires** puis **Exécuter quand même**.
 
 **Linux** :
 
-- AppImage : `chmod +x *.AppImage` puis lancez le fichier ;
-- Debian / Ubuntu : `sudo apt install ./temple-du-ciel-3d_*.deb`.
+- AppImage : `chmod +x Temple.du.Ciel.3D-*-linux-x86_64.AppImage` puis lancez le fichier ;
+- Debian / Ubuntu : `sudo apt install ./Temple.du.Ciel.3D-*-linux-amd64.deb`.
 
 ## Développement
 
